@@ -1,0 +1,75 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color: #fff;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+header {
+  padding: 80px 20px;
+  background: rgba(0,0,0,0.5);
+}
+header h1 {
+  font-size: 3em;
+  margin: 0;
+  animation: glow 2s infinite alternate;
+}
+header p { font-size: 1.2em; }
+@keyframes glow {
+  from { text-shadow: 0 0 10px #0ff,0 0 20px #0ff; }
+  to { text-shadow: 0 0 20px #ff0,0 0 40px #0ff; }
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+nav a:hover { background: #fff; color: #2c3e50; }
+
+section { padding: 60px 20px; }
+h2 { margin-bottom: 20px; font-size: 2em; }
+
+/* Card Style */
+.card {
+  background: rgba(255,255,255,0.1);
+  margin: 10px auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 70%;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.2);
+}
+
+/* List */
+ul { list-style: none; padding: 0; }
+ul li { margin: 10px 0; font-size: 1.2em; }
+
+/* Timeline Effect */
+.timeline { margin: auto; width: 70%; }
+.timeline div {
+  background: rgba(255,255,255,0.1);
+  margin: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+.timeline div:hover { transform: translateY(-5px); background: rgba(255,255,255,0.2); }
+
+/* Footer */
+footer {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+}
+
+/* Scroll Animation */
+.hidden { opacity: 0; transform: translateY(30px); transition: all 1s; }
+.show { opacity: 1; transform: translateY(0); }
